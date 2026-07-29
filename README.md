@@ -50,5 +50,5 @@
 
 ### 1. Repository Clone
 ```bash
-git clone [https://github.com/yourusername/corkboard.git](https://github.com/yourusername/corkboard.git)
-cd corkboard
+[git clone [https://github.com/yourusername/corkboard.git](https://github.com/yourusername/corkboard.git)
+cd corkboard](https://github.com/Fanuel-Dev/task-board.git)
